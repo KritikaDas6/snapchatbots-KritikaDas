@@ -1,5 +1,5 @@
-import { Text } from "react-native";
+// import { Text } from "react-native";
 
-export default function SongScreen({ navigation }) {
-  return <Text>Hello</Text>;
-}
+// export default function SongScreen({ navigation }) {
+//   return <Text>Hello</Text>;
+// }

@@ -3,6 +3,8 @@ import { StatusBar } from "expo-status-bar";
 import { StyleSheet, SafeAreaView, Platform, Text } from "react-native";
 import BasicChatbot from "../components/BasicChatbot";
 import AlexisChatbot from "../components/AlexisChatbot";
+import KritikaChatbot from "../components/KritikaChatbot";
+import VaughnChatbot from "../components/VaughnChatbot";
 
 // prettier-ignore
 export const CHATBOTS = {
@@ -17,6 +19,20 @@ export const CHATBOTS = {
     name: "Dog Trivia",
     imageUrl: "https://img.freepik.com/free-vector/cute-dog-robot-cartoon-character-animal-technology-isolated_138676-3143.jpg?w=150",
     component: AlexisChatbot,
+  },
+
+  "KritikaChatbot": {
+    id: "KritikaChatbot",
+    name: "Unhinged Trivia",
+    imageUrl: "https://img.freepik.com/free-vector/cute-dog-robot-cartoon-character-animal-technology-isolated_138676-3143.jpg?w=150",
+    component: KritikaChatbot,
+  },
+
+  "VaughnChatbot": {
+    id: "VaughnChatbot",
+    name: "Math Trivia",
+    imageUrl: "https://img.freepik.com/free-vector/cute-dog-robot-cartoon-character-animal-technology-isolated_138676-3143.jpg?w=150",
+    component: VaughnChatbot,
   }
 };
 
